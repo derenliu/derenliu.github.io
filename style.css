@@ -113,3 +113,18 @@ footer div{justify-content:space-between;color:var(--muted);font-size:14px;borde
  .bio h1{font-size:clamp(30px,9vw,36px)}
  .focus{font-size:14px}
 }
+
+.projects{padding:0;list-style:none;counter-reset:project}
+.projects>li{counter-increment:project;position:relative;padding-left:44px}
+.projects>li:before{content:counter(project,decimal-leading-zero);font-size:16px;font-variant-numeric:tabular-nums;color:var(--link);position:absolute;left:0;line-height:29px}
+.projects>li+li{border-top:1px solid var(--rule);margin-top:26px;padding-top:26px}
+.projects ul{font-size:17px;line-height:1.56;padding-left:1.08em;list-style:disc;margin:12px 0 0}
+.projects ul li+li{margin-top:8px}
+.projects li::marker{color:var(--muted);font-size:.8em}
+.projects .more{margin-top:7px;font-size:15px}
+@media(max-width:640px){
+ .projects>li{padding-left:0}
+ .projects h3{padding-left:32px}
+ .projects>li:before{line-height:26px;font-size:15px}
+ .projects ul{font-size:16px}
+}
