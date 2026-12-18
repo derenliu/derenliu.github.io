@@ -1,0 +1,115 @@
+:root{--ink:#23201d;--body:#423f3b;--muted:#6d645d;--link:#a43e07;--orange:#b94709;--rule:#dfd9d2;--paper:#fdfcf9;--side:clamp(255px,27vw,310px);--gap:clamp(42px,6vw,84px)}
+*{box-sizing:border-box}
+body{background:var(--paper);margin:0;color:var(--body);font:18px/1.62 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+nav,main,footer div{width:min(1090px,88%);margin-inline:auto}
+a,button{color:var(--link);text-decoration:underline;text-underline-offset:.19em;text-decoration-thickness:1px;text-decoration-color:#d89771}
+a:hover,button:hover{color:#792803;text-decoration:underline;text-decoration-color:currentColor}
+button{font:inherit;border:0;background:transparent;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--link);outline-offset:5px}
+[hidden]{display:none!important}
+.skip{position:absolute;left:-10000px}
+.skip:focus{top:10px;left:6%;background:var(--paper);padding:8px;z-index:5}
+nav,.contact,.contact a,.contact button,[data-address],.venue,.more,.pdf,footer div,nav a,#figure-controls{display:flex;align-items:center}
+nav{min-height:78px;gap:36px;border-bottom:1px solid var(--rule);font-size:16px}
+nav a,.contact a,.contact button,.more,.pdf{gap:7px;min-height:36px;text-decoration:none;font-weight:500}
+nav a{color:var(--ink);position:relative}
+nav a:last-child{margin-left:auto}
+nav a[aria-current]{color:var(--link)}
+nav a[aria-current]:after{content:"";height:2px;background:var(--orange);position:absolute;left:0;right:0;bottom:0}
+nav a:hover{text-decoration:none;color:var(--link)}
+.icon{width:1em;height:1em}
+.profile,.row{display:grid;grid-template-columns:var(--side) minmax(0,1fr);column-gap:var(--gap)}
+.profile{padding:56px 0;align-items:center}
+.portrait{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:3px}
+.bio:only-child{grid-column:1/-1;max-width:760px}
+h1,h2,h3,p,figure,ol{margin:0}
+h1,h2,h3{color:var(--ink);font-weight:500;line-height:1.16;text-wrap:pretty}
+h1{font-size:clamp(52px,5.5vw,76px);letter-spacing:-.036em;margin-left:-.045em}
+h2{font-size:clamp(26px,2.45vw,33px);letter-spacing:-.04em}
+h3{font-size:22px;line-height:1.32;letter-spacing:-.022em}
+.focus{color:var(--link);font-size:clamp(18px,1.65vw,22px);letter-spacing:-.018em;margin:8px 0 21px;line-height:1.36;font-weight:500}
+p{margin:0 0 16px;text-wrap:pretty}
+.contact{flex-wrap:wrap;gap:5px 27px;font-size:15px;margin-top:19px}
+.contact .icon{width:17px;height:17px}
+[data-address]{gap:10px;flex-wrap:wrap}
+[data-copy]{font-size:13px;color:var(--muted)}
+.row{border-top:1px solid var(--rule);padding:43px 0 44px}
+.row h2:before{content:"";display:block;background:var(--orange);height:3px;width:38px;margin:4px 0 16px}
+.row p:first-child{color:var(--ink);font-size:clamp(21px,1.9vw,25px);line-height:1.38;letter-spacing:-.022em}
+.more{display:inline-flex;font-size:16px}
+.paths{display:flex;flex-wrap:wrap;gap:6px 28px}
+.catalogue{max-width:850px;margin:46px auto 0;min-height:60vh}
+.catalogue h1{font-size:clamp(44px,5vw,65px);margin-bottom:25px}
+.subjects{display:flex;gap:8px 32px;flex-wrap:wrap;border-bottom:1px solid var(--rule)}
+.subjects a{font-size:18px;line-height:1.3;font-weight:500;padding:12px 1px 14px;color:var(--muted);text-decoration:none;margin-bottom:-1px;border-bottom:3px solid transparent}
+.subjects a:hover,.subjects a[aria-selected="true"]{color:var(--link)}
+.subjects a[aria-selected="true"]{border-color:var(--orange)}
+.subject-panel{padding:34px 0 12px}
+.subject-panel h2{margin-bottom:20px}
+.subject-panel[role="tabpanel"]>h2{display:none}
+.catalogue .empty{margin:0;color:var(--muted);font-size:17px}
+.papers{list-style:none;padding:0;min-width:0}
+.papers li:target,.catalogue section{scroll-margin-top:20px}
+.papers li:last-child p{margin-bottom:0}
+.papers li+li{margin-top:26px;border-top:1px solid var(--rule);padding-top:26px}
+.pubinfo{color:var(--link);font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:500;margin-bottom:8px}
+.pubinfo span{margin:0 4px}
+.title,h3 a{color:inherit;text-decoration:none}
+.by{font-size:16px;margin:10px 0 1px}
+.by strong{font-weight:500;color:var(--ink)}
+.venue{gap:19px;font-size:15px;flex-wrap:wrap}
+.pdf{gap:3px}
+article,.intro,.entry{max-width:760px;margin-inline:auto}
+article,.intro{margin-top:56px}
+article h1,.intro h1{margin-bottom:24px;font-size:clamp(44px,5vw,65px)}
+article h2{margin:42px 0 20px;padding-top:25px;border-top:1px solid var(--rule)}
+article .contact{margin-top:34px;border-top:1px solid var(--rule);padding-top:24px}
+.detailed p{font-size:17px;margin-top:12px}
+figure{max-width:620px;margin:22px auto 26px}
+figure img,#spin-ring{display:block;width:100%;height:auto}
+figcaption{text-align:center;color:var(--muted);font-size:15px}
+#figure-controls{justify-content:center;gap:12px;margin:10px auto}
+input[type=range]{width:40%;max-width:245px;accent-color:var(--orange);height:30px;cursor:ew-resize}
+output{min-width:5ch;color:var(--link);font-variant-numeric:tabular-nums;text-align:left}
+footer div{justify-content:space-between;color:var(--muted);font-size:14px;border-top:1px solid var(--rule);padding:22px 0 34px;margin-top:32px}
+@media(max-width:980px){
+ :root{--side:26vw;--gap:4.5vw}
+ nav,main,footer div{width:91%}
+ body{font-size:17px}
+ .profile{padding:42px 0}
+ .contact{gap:2px 20px}
+}
+@media(max-width:765px){
+ nav,main,footer div{width:89%}
+ body{font-size:16px}
+ nav{gap:18px;font-size:15px;min-height:71px}
+ .row{display:block;padding:31px 0}
+ .catalogue{margin-top:30px}
+ .catalogue h1{margin-bottom:14px}
+ .subjects a{font-size:16px}
+ .subject-panel{padding-top:25px}
+ .paths{gap:4px 20px}
+ .row h2{margin-bottom:21px}
+ .row h2:before{margin:0 0 11px;width:28px}
+ .profile{grid-template-columns:clamp(118px,32vw,180px) minmax(0,1fr);gap:21px 5vw;padding:32px 0 29px}
+ .bio{display:contents}
+ .portrait{grid-column:1;grid-row:1/3}
+ .bio h1,.focus{grid-column:2}
+ .bio h1{font-size:clamp(36px,8.4vw,54px);align-self:end}
+ .focus{font-size:clamp(15px,3.5vw,19px);margin:-12px 0 0;align-self:start}
+ .bio p,.bio .contact{grid-column:1/-1;margin:0}
+ .bio:only-child h1,.bio:only-child .focus{grid-column:1/-1}
+ .contact{font-size:15px;gap:4px 19px}
+ .contact a,.contact button{min-height:38px}
+ h3{font-size:20px}
+ .by,.venue{font-size:15px}
+ .detailed p{font-size:16px}
+ article,.intro{margin-top:34px}
+}
+@media(max-width:400px){
+ nav{gap:14px;font-size:14px}
+ .contact{font-size:14px;gap:2px 14px}
+ .contact [data-address]{flex-basis:100%}
+ .bio h1{font-size:clamp(30px,9vw,36px)}
+ .focus{font-size:14px}
+}

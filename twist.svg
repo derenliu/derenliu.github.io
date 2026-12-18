@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540"><g transform="translate(360 272)" font-family="Helvetica Neue,Arial,sans-serif" text-anchor="middle">
+    <ellipse rx="244" ry="180.56" fill="none" stroke="#bcafa1" stroke-width="2"/>
+    <text y="2" font-size="44" fill="#a43e07">30°</text>
+    <text y="31" font-size="23" fill="#6d645d">per site</text><g transform="translate(244 0)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      <text x="20" y="-35" font-family="Georgia,serif" font-size="32" font-style="italic" fill="#403932">z</text>
+      <g transform="rotate(0)" fill="#ba4608">
+        <path d="M0 0H27" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M38 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="82" text-anchor="middle" y="8" font-size="23" fill="#51463b">0°</text>
+    </g><g transform="translate(211.31019852340305 -90.27999999999999)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      
+      <g transform="rotate(23.13407278408038)" fill="#ba4608">
+        <path d="M0 0H24.903132598625746" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M35.903132598625746 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="71.01408311032398" text-anchor="middle" y="-28.999999999999993" font-size="23" fill="#51463b">30°</text>
+    </g><g transform="translate(122.00000000000003 -156.36954690731824)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      
+      <g transform="rotate(52.03853603228587)" fill="#ba4608">
+        <path d="M0 0H20.262043674357404" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M31.262043674357404 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="41.00000000000001" text-anchor="middle" y="-56.08587988004845" font-size="23" fill="#51463b">60°</text>
+    </g><g transform="translate(1.494069094959771e-14 -180.56)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      
+      <g transform="rotate(90)" fill="#ba4608">
+        <path d="M0 0H17.64" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M28.64 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="5.021051876504148e-15" text-anchor="middle" y="-66" font-size="23" fill="#51463b">90°</text>
+    </g><g transform="translate(-121.99999999999994 -156.36954690731827)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      
+      <g transform="rotate(127.96146396771412)" fill="#ba4608">
+        <path d="M0 0H20.262043674357397" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M31.262043674357397 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="-40.99999999999998" text-anchor="middle" y="-56.085879880048466" font-size="23" fill="#51463b">120°</text>
+    </g><g transform="translate(-211.31019852340305 -90.27999999999999)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      
+      <g transform="rotate(156.86592721591964)" fill="#ba4608">
+        <path d="M0 0H24.903132598625746" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M35.903132598625746 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="-71.01408311032398" text-anchor="middle" y="-28.999999999999993" font-size="23" fill="#51463b">150°</text>
+    </g><g transform="translate(-244 -2.211222260540461e-14)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      
+      <g transform="rotate(180)" fill="#ba4608">
+        <path d="M0 0H27" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M38 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="-48" text-anchor="end" y="7.999999999999991" font-size="23" fill="#51463b">180°</text>
+    </g><g transform="translate(-211.31019852340307 90.27999999999994)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      
+      <g transform="rotate(-156.86592721591964)" fill="#ba4608">
+        <path d="M0 0H24.903132598625753" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M35.90313259862575 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="-71.01408311032398" text-anchor="middle" y="39.999999999999986" font-size="23" fill="#51463b">210°</text>
+    </g><g transform="translate(-122.00000000000011 156.3695469073182)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      
+      <g transform="rotate(-127.96146396771417)" fill="#ba4608">
+        <path d="M0 0H20.262043674357407" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M31.262043674357407 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="-41.000000000000036" text-anchor="middle" y="63.42562584220406" font-size="23" fill="#51463b">240°</text>
+    </g><g transform="translate(-4.482207284879313e-14 180.56)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      
+      <g transform="rotate(-90.00000000000001)" fill="#ba4608">
+        <path d="M0 0H17.64" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M28.64 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="-1.5063155629512442e-14" text-anchor="middle" y="72" font-size="23" fill="#51463b">270°</text>
+    </g><g transform="translate(122.00000000000003 156.36954690731824)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      
+      <g transform="rotate(-52.03853603228587)" fill="#ba4608">
+        <path d="M0 0H20.262043674357404" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M31.262043674357404 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="41.00000000000001" text-anchor="middle" y="63.42562584220407" font-size="23" fill="#51463b">300°</text>
+    </g><g transform="translate(211.31019852340296 90.28000000000009)">
+      <path d="M0 0V36" stroke="#918279" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <ellipse rx="38" ry="28.12" fill="#fcf4ea" fill-opacity=".88" stroke="#d8bba2" stroke-width="1.25"/>
+      <path d="M0 0H38" stroke="#b48c6b" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M0 0V-42" stroke="#403932" stroke-width="2.3"/>
+      <path d="M0 -47L-4.5 -36H4.5Z" fill="#403932"/>
+      
+      <g transform="rotate(-23.134072784080413)" fill="#ba4608">
+        <path d="M0 0H24.903132598625753" stroke="#ba4608" stroke-width="5.2"/>
+        <path d="M35.90313259862575 0l-13 -7v14z"/>
+      </g>
+      <circle r="4.5" fill="#362b23" stroke="#fffaf2" stroke-width="1.1"/>
+      <text x="71.01408311032395" text-anchor="middle" y="40.00000000000003" font-size="23" fill="#51463b">330°</text>
+    </g></g></svg>
